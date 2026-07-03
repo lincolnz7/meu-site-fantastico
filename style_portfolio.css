@@ -1,0 +1,70 @@
+.grafico{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 600px;
+    transition: width 0.8s;
+}
+.grafico:hover{
+    width: 1000px;
+}
+
+#menu{
+    background-color: rgb(85, 3, 3);
+}
+
+.neon-vermelho {
+    color: #ff0000;
+    font-size: 50px;
+    font-weight: bold;
+
+    text-shadow:
+        0 0 5px #ff0000,
+        0 0 10px #000000,
+        0 0 20px #000000,
+        0 0 40px #070000,
+        0 0 80px #ff3333,
+        0 0 120px #ff6666;
+}
+
+body{
+    background-image: url(https://public-files.gumroad.com/ayjcuviko7p6w3ksvgblwsxlwejs);
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+}
+
+.foto{
+    width: 200px;
+    margin-top: 70px;
+    border-radius: 50%;
+    border: 6px double rgb(245, 245, 245); 
+    box-shadow: 10px 10px 10px rgb(0, 0, 0, 0.5)
+
+}
+
+.links2{
+    background-color: rgb(0, 0, 0);
+    margin: 0.5rem;
+    margin-top: 1rem;
+    margin-right: 1rem;
+    margin-left: 26rem;
+    padding: 1rem 0.5rem;
+    box-shadow: 5px 0px 5px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.links2 a{
+    text-decoration: none;
+    color: #ff0000;
+    font-weight: 600;
+    font-size: 1.3rem;
+    font-family: sans-serif;
+}
+
+.linha{
+    height: 1.8rem;
+    border-left: 1px solid black;
+}

@@ -1,0 +1,32 @@
+.neon-azul {
+    color: #7ec8ff;
+    font-size: 50px;
+    font-weight: bold;
+    text-shadow:
+        0 0 5px #00aaff,
+        0 0 10px #00aaff,
+        0 0 20px #00aaff,
+        0 0 40px #00aaff,
+        0 0 80px #00aaff;
+}
+
+#menu{
+    
+    background-color: rgb(0, 47, 255);
+    width: 400px;
+    height: 1500px;
+    text-align: center;
+    box-shadow: 10px 0px 5px rgb(0, 0, 0, 0.4);
+    float: left;
+    margin-top: -20px;
+    
+}
+
+body{
+    background-image: url(https://64.media.tumblr.com/ee4eb3db4e9f6010c0a4f02bb8634c4e/dc3b4c31dcf23e82-d8/s1280x1920/1a28dbad08a64ca25923cc32267020422f49c583.gif);
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+}
+
